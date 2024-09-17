@@ -1,5 +1,6 @@
 [Challenge August-2015](https://dmcommunity.org/challenge/challenge-august-2015/)
- DMN Model: https://github.com/Gnorion/DMN-Challenges/blob/main/DMC03A%20Merge%20Duplicates.dmn
+ 
+DMN Model: https://github.com/Gnorion/DMN-Challenges/blob/main/DMC03A%20Merge%20Duplicates.dmn
 
 ![image](https://github.com/user-attachments/assets/ca57a01a-327e-4f67-a268-5c982c96d1a8)
 
