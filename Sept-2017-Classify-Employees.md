@@ -1,6 +1,7 @@
 Problem Definition: [Classify Employees](https://dmcommunity.org/challenge/challenge-sep-2017/)
 
-DMN Model https://github.com/Gnorion/DMN-Challenges/blob/main/DMC01%20Classify%20Employees.dmn
+[Download DMN Model](https://github.com/Gnorion/DMN-Challenges/blob/main/DMC01%20Classify%20Employees.dmn)
+
 # Gnorion DMN Solution
 ![image](https://github.com/user-attachments/assets/a2687bd4-6bd8-400b-b7f4-6ed161db81d4)
 
