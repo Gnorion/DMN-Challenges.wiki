@@ -2,6 +2,7 @@
 
 ![image](https://github.com/user-attachments/assets/ca57a01a-327e-4f67-a268-5c982c96d1a8)
 
+ DMN Model: https://github.com/Gnorion/DMN-Challenges/blob/main/DMC03A%20Merge%20Duplicates.dmn
 # Simple Variation (Just the Items)
 ![image](https://github.com/user-attachments/assets/001516f6-6a5e-4552-97d0-51022eda9ed0)
 
