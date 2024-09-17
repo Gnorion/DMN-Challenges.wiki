@@ -2,7 +2,7 @@ Welcome to the DMN-Challenges wiki!
 
 [Decision Modeling Community Challenge Problems](https://dmcommunity.org/challenge/)
 
-
+* [[June‐2015 Make a Good Burger]]
 * [[August‐2015 Find Duplicates]]   
 * [[Sept‐2015 Collections Of Cars]] Manipulating collections
 * [[Sept-2017 Classify Employees]]  Filtering and summarizing collections
