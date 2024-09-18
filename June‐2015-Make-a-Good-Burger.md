@@ -1,5 +1,7 @@
 [Original Problem Specification](https://dmcommunity.org/challenge/make-a-good-burger/)
 
+[Download DMN Model](https://github.com/Gnorion/DMN-Challenges/blob/main/DMC04%20Make%20a%20Good%20Burger.dmn)
+
 ![image](https://github.com/user-attachments/assets/535e8549-9291-4d2f-82c3-54e6a66f3c04)
 
 ![image](https://github.com/user-attachments/assets/e2674278-8969-46af-8919-38506fd85710)
