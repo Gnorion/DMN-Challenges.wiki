@@ -1,4 +1,4 @@
-
+[Download DMN Model](https://github.com/Gnorion/DMN-Challenges/blob/main/Einstein.dmn)
 
 ![image](https://github.com/user-attachments/assets/e1c21e09-e66e-4faf-9413-89bfa4ecaeb8)
 ```
