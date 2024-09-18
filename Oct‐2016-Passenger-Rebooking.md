@@ -1,3 +1,9 @@
 [Oct-2106 Passenger Rebooking](https://dmcommunity.org/challenge/challenge-oct-2016/)
 
-![image](https://github.com/user-attachments/assets/fe162bd6-a53b-4f4e-879d-03bc123bc2d6)
+![image](https://github.com/user-attachments/assets/c2ab0f8e-5466-4018-9916-eb23f1f4898b)
+
+## Inconvenienced Passengers
+![image](https://github.com/user-attachments/assets/257f826f-2632-4b38-91b1-c2d5e8702dff)
+
+## Reschedule Passengers (TODO)
+
